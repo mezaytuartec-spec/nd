@@ -5,7 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ND — Video Editor</title>
 <meta name="description" content="Video editor for YouTube, gaming, podcasts and short-form content. Premiere Pro and After Effects.">
-<link rel="icon" href="logo.png">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="ND — Video Editor">
+<meta property="og:description" content="Clean edits, smooth transitions and good pacing for YouTube, gaming, podcasts and short-form content.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="logo@2x.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo@2x.png">
+<link rel="preconnect" href="https://www-ccv.adobe.io">
+<link rel="preload" as="image" href="logo@2x.png">
 <style>
   :root{--ink:#111;--mut:#6b6b70;--line:#e8e8ec;--bg:#fff;--soft:#f5f5f7;--brand:#8c1a4b;--brand2:#c2185b}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -46,11 +55,11 @@
 
   .work{display:grid;gap:56px}
   .item .frame{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#191919;box-shadow:0 20px 60px rgba(0,0,0,.12)}
-  .item iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .item iframe{background:#191919;position:absolute;inset:0;width:100%;height:100%;border:0}
   .meta{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 6px 0;flex-wrap:wrap}
   .meta h3{font-size:22px;letter-spacing:-.02em}
   .meta p{color:var(--mut);font-size:15px}
-  .meta a{font-size:14px;color:var(--mut);border-bottom:1px solid var(--line)}
+  .meta a{font-size:14px;color:var(--mut);padding:8px 0;min-height:36px;display:inline-flex;align-items:center}
   .meta a:hover{color:var(--ink)}
 
   .about{background:var(--soft)}
@@ -69,6 +78,10 @@
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
   .reveal.in{opacity:1;transform:none}
 
+  a:focus-visible,.btn:focus-visible{outline:2px solid var(--brand2);outline-offset:3px}
+  .btn img{flex:none}
+  noscript style{display:none}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
   @media(max-width:760px){
     .pill{display:none}
     .cols{grid-template-columns:1fr;gap:32px}
@@ -81,9 +94,10 @@
 </style>
 </head>
 <body>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 
 <header class="top">
-  <a href="#top" class="id"><img src="logo.png" srcset="logo.png 1x, logo@2x.png 2x" alt="ND"><span>ND<small>Video Editor</small></span></a>
+  <a href="#top" class="id"><img src="logo.png" srcset="logo.png 1x, logo@2x.png 2x" alt="ND" width="34" height="34"><span>ND<small>Video Editor</small></span></a>
   <nav class="pill">
     <a href="#top" class="on">Home</a>
     <a href="#work">Work</a>
@@ -95,7 +109,7 @@
 
 <main id="top">
   <div class="hero">
-    <img src="logo@2x.png" alt="ND logo">
+    <img src="logo@2x.png" alt="ND logo" width="76" height="76" fetchpriority="high">
     <h1>Clean edits.<br><span>Good pacing.</span></h1>
     <p class="lead">Video editor for YouTube, gaming, podcasts and short-form content.</p>
     <div class="btns">
@@ -153,8 +167,8 @@
       <h2>Need a video editor?</h2>
       <p>Send me a message on Discord: <b>ND420</b></p>
       <div class="btns">
-        <a class="btn dark" href="https://discord.com/users/525665783267852288" target="_blank" rel="noopener"><img src="icon-discord.png" alt="">Discord · ND420</a>
-        <a class="btn light" href="https://www.behance.net/ND14portfolio" target="_blank" rel="noopener"><img src="icon-behance.png" alt="">Behance portfolio</a>
+        <a class="btn dark" href="https://discord.com/users/525665783267852288" target="_blank" rel="noopener"><img src="icon-discord.png" alt="" width="24" height="18">Discord · ND420</a>
+        <a class="btn light" href="https://www.behance.net/ND14portfolio" target="_blank" rel="noopener"><img src="icon-behance.png" alt="" width="28" height="18">Behance portfolio</a>
       </div>
     </div>
   </section>
